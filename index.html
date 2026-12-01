@@ -13,6 +13,28 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" href="/apple-touch-icon.png">
 
+<!-- Supabase still sends account emails to the old Site URL (marbaquero.github.io),
+     which lands here. Hand the session in the fragment to the portal instead of
+     dropping it. Remove once Authentication -> URL Configuration points at
+     app.cuidaradistancia.com. -->
+<script>
+(function () {
+  var h = location.hash || "";
+  if (h.indexOf("access_token=") === -1) return;
+  var type = (new URLSearchParams(h.slice(1))).get("type");
+  var target = type === "recovery"
+    ? "https://app.cuidaradistancia.com/reset-password.html"
+    : (type === "invite" || type === "signup")
+      ? "https://app.cuidaradistancia.com/accept-invitation.html"
+      : null;
+  if (!target) return;
+  // Drop the token from this page's URL before anything else reads it (the
+  // marketing page loads Google Analytics further down the head).
+  try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  location.replace(target + h);
+})();
+</script>
+
 <title>Cuidar a Distancia | Coordina el cuidado familiar a distancia</title>
 <meta name="google-site-verification" content="1QR7AHAzI8DEBszIC6gbovxjDfD-cFfSRsTNLmsNFY8" />
 <meta name="description" content="Sepa cómo está su familiar hoy: reportes diarios, medicinas, pagos a cuidadoras y gastos del hogar en un solo lugar, desde cualquier lugar." data-es-content="Sepa cómo está su familiar hoy: reportes diarios, medicinas, pagos a cuidadoras y gastos del hogar en un solo lugar, desde cualquier lugar." data-en-content="Know how your parent is doing today: daily updates, medicines, caregiver payments and household expenses in one place, from anywhere.">
