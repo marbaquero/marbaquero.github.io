@@ -27,7 +27,11 @@
     : (type === "invite" || type === "signup")
       ? "https://app.cuidaradistancia.com/accept-invitation.html"
       : null;
-  if (target) location.replace(target + h);
+  if (!target) return;
+  // Drop the token from this page's URL before anything else reads it (the
+  // marketing page loads Google Analytics further down the head).
+  try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+  location.replace(target + h);
 })();
 </script>
 
