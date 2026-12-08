@@ -1331,6 +1331,11 @@ section.shifts h2{max-width:38ch!important}
 @media(max-width:600px){.wa-float{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));width:52px;height:52px}.wa-float--stacked{bottom:calc(70px + env(safe-area-inset-bottom))}.wa-float svg{width:28px;height:28px}}
 @media(prefers-reduced-motion:reduce){.wa-float{transition:none}}
 </style>
+<style>
+section.pricing.outcomes-only{background:transparent;padding:56px 0 0}
+section.pricing.outcomes-only .pricing-outcomes{margin-top:0;padding-top:0;border-top:0}
+@media(max-width:700px){section.pricing.outcomes-only{padding-top:32px}}
+</style>
 </head>
 <body>
 <a class="home-float" href="#top" aria-label="Cuidar a Distancia — volver al inicio" title="Cuidar a Distancia — volver al inicio"><span class="home-mark" aria-hidden="true">✳</span><span class="home-label">Cuidar a Distancia</span><span class="home-label-short" data-en="Home">Inicio</span></a>
@@ -1595,7 +1600,57 @@ section.shifts h2{max-width:38ch!important}
       </div>
     </section>
 
-    <section class="how" id="how" aria-labelledby="hw">
+    <section class="pricing outcomes-only" id="outcomes" aria-labelledby="outcomes-title">
+  <div class="wrap">
+    <div class="pricing-outcomes">
+      <div class="pricing-outcomes-head">
+        <h3 id="outcomes-title" data-en="Three problems, solved in one place.">Tres problemas, resueltos en un solo lugar.</h3>
+      </div>
+      <div class="outcomes">
+        <article class="outcome">
+          <p class="outcome-tag" data-en="01 · Expenses">01 · Gastos</p>
+          <h4 data-en="Organize expenses, without arguing from memory">Organizar los gastos, sin discutir de memoria</h4>
+          <p class="outcome-fear" data-en="“My family thinks I spend too much on Mom's care.”">«Mi familia cree que gasto demasiado en el cuidado de mamá.»</p>
+          <p class="outcome-body" data-en="Every expense keeps its receipt and the household balance is always visible. At month end, one clear report instead of a group chat.">Cada gasto queda con su recibo y el saldo del hogar siempre está a la vista. Al cierre del mes, un reporte claro en lugar de una cadena de mensajes.</p>
+          <ul class="checks">
+            <li data-en="Deposits, expenses and balance up to date">Depósitos, gastos y saldo al día</li>
+            <li data-en="Caregiver payments with receipts">Pagos a cuidadoras con comprobante</li>
+            <li data-en="Monthly report, ready as a PDF">Reporte mensual, listo en PDF</li>
+          </ul>
+          <p class="outcome-apps" data-en="Admin Expenses · Mom's Expenses · Payments · History">Gastos Admin · Gastos Mamá · Pagos · Historial</p>
+        </article>
+
+        <article class="outcome">
+          <p class="outcome-tag" data-en="02 · Care">02 · Cuidado</p>
+          <h4 data-en="Coordinate care, so nothing falls through the cracks">Coordinar el cuidado, sin que nada se pierda</h4>
+          <p class="outcome-fear" data-en="“I forgot to tell the doctor about her new medicine.”">«Olvidé contarle al médico de su nueva medicina.»</p>
+          <p class="outcome-body" data-en="Reports by shift, medicine inventory and one consolidated summary for the appointment. When someone asks, the answer is at hand.">Reportes por turno, inventario de medicinas y un resumen consolidado para la consulta. Cuando le pregunten, la respuesta está a mano.</p>
+          <ul class="checks">
+            <li data-en="Daily report: meals, mood, medicines">Reporte diario: comidas, ánimo, medicinas</li>
+            <li data-en="Days of stock and a weekly pill organizer">Días de stock y pastillero semanal</li>
+            <li data-en="A summary ready for the doctor">Un resumen listo para el médico</li>
+          </ul>
+          <p class="outcome-apps" data-en="Rosita · Inventory · Medical · History">Rosita · Inventario · Médico · Historial</p>
+        </article>
+
+        <article class="outcome">
+          <p class="outcome-tag" data-en="03 · Team">03 · Equipo</p>
+          <h4 data-en="Coordinate the team, without everything going through you">Coordinar al equipo, sin que todo pase por usted</h4>
+          <p class="outcome-fear" data-en="“I'm doing everything, and everyone asks me the same thing.”">«Soy quien hace todo, y todos preguntan lo mismo.»</p>
+          <p class="outcome-body" data-en="Every caregiver logs their shift under their own name. You open one panel and see the whole day — no voice notes to chase, no story to repeat.">Cada cuidadora registra su turno con su nombre. Usted abre un solo panel y ve el día completo, sin pedir audios ni repetir la historia.</p>
+          <ul class="checks">
+            <li data-en="Up to 3 caregivers by private link">Hasta 3 cuidadoras por enlace privado</li>
+            <li data-en="Each entry carries the writer's name">Cada registro lleva el nombre de quien escribe</li>
+            <li data-en="One panel for you, from any country">Un solo panel para usted, desde cualquier país</li>
+          </ul>
+          <p class="outcome-apps" data-en="Rosita · Payments · Mom's Expenses">Rosita · Pagos · Gastos Mamá</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="hw">
       <p class="mono" data-en="How it starts">Cómo empieza</p>
       <h2 id="hw" style="margin-top:12px" data-en="We set it up with you, once.">Lo configuramos con usted, una sola vez.</h2>
       <ol class="steps">
@@ -1669,51 +1724,7 @@ section.shifts h2{max-width:38ch!important}
     <p class="plans-note" data-en="Cancel anytime. Because caregiving is unpredictable.">Cancele cuando quiera. Porque cuidar es impredecible.</p>
     <p class="plans-note" data-en="Done-with-you setup $99 one time, free for the first 10 households.">Configuración personalizada $99 una vez, gratis para los primeros 10 hogares.</p>
 
-    <div class="pricing-outcomes">
-      <div class="pricing-outcomes-head">
-        <h3 data-en="Three problems, solved in one place.">Tres problemas, resueltos en un solo lugar.</h3>
-      </div>
-      <div class="outcomes">
-        <article class="outcome">
-          <p class="outcome-tag" data-en="01 · Expenses">01 · Gastos</p>
-          <h4 data-en="Organize expenses, without arguing from memory">Organizar los gastos, sin discutir de memoria</h4>
-          <p class="outcome-fear" data-en="“My family thinks I spend too much on Mom's care.”">«Mi familia cree que gasto demasiado en el cuidado de mamá.»</p>
-          <p class="outcome-body" data-en="Every expense keeps its receipt and the household balance is always visible. At month end, one clear report instead of a group chat.">Cada gasto queda con su recibo y el saldo del hogar siempre está a la vista. Al cierre del mes, un reporte claro en lugar de una cadena de mensajes.</p>
-          <ul class="checks">
-            <li data-en="Deposits, expenses and balance up to date">Depósitos, gastos y saldo al día</li>
-            <li data-en="Caregiver payments with receipts">Pagos a cuidadoras con comprobante</li>
-            <li data-en="Monthly report, ready as a PDF">Reporte mensual, listo en PDF</li>
-          </ul>
-          <p class="outcome-apps" data-en="Admin Expenses · Mom's Expenses · Payments · History">Gastos Admin · Gastos Mamá · Pagos · Historial</p>
-        </article>
 
-        <article class="outcome">
-          <p class="outcome-tag" data-en="02 · Care">02 · Cuidado</p>
-          <h4 data-en="Coordinate care, so nothing falls through the cracks">Coordinar el cuidado, sin que nada se pierda</h4>
-          <p class="outcome-fear" data-en="“I forgot to tell the doctor about her new medicine.”">«Olvidé contarle al médico de su nueva medicina.»</p>
-          <p class="outcome-body" data-en="Reports by shift, medicine inventory and one consolidated summary for the appointment. When someone asks, the answer is at hand.">Reportes por turno, inventario de medicinas y un resumen consolidado para la consulta. Cuando le pregunten, la respuesta está a mano.</p>
-          <ul class="checks">
-            <li data-en="Daily report: meals, mood, medicines">Reporte diario: comidas, ánimo, medicinas</li>
-            <li data-en="Days of stock and a weekly pill organizer">Días de stock y pastillero semanal</li>
-            <li data-en="A summary ready for the doctor">Un resumen listo para el médico</li>
-          </ul>
-          <p class="outcome-apps" data-en="Rosita · Inventory · Medical · History">Rosita · Inventario · Médico · Historial</p>
-        </article>
-
-        <article class="outcome">
-          <p class="outcome-tag" data-en="03 · Team">03 · Equipo</p>
-          <h4 data-en="Coordinate the team, without everything going through you">Coordinar al equipo, sin que todo pase por usted</h4>
-          <p class="outcome-fear" data-en="“I'm doing everything, and everyone asks me the same thing.”">«Soy quien hace todo, y todos preguntan lo mismo.»</p>
-          <p class="outcome-body" data-en="Every caregiver logs their shift under their own name. You open one panel and see the whole day — no voice notes to chase, no story to repeat.">Cada cuidadora registra su turno con su nombre. Usted abre un solo panel y ve el día completo, sin pedir audios ni repetir la historia.</p>
-          <ul class="checks">
-            <li data-en="Up to 3 caregivers by private link">Hasta 3 cuidadoras por enlace privado</li>
-            <li data-en="Each entry carries the writer's name">Cada registro lleva el nombre de quien escribe</li>
-            <li data-en="One panel for you, from any country">Un solo panel para usted, desde cualquier país</li>
-          </ul>
-          <p class="outcome-apps" data-en="Rosita · Payments · Mom's Expenses">Rosita · Pagos · Gastos Mamá</p>
-        </article>
-      </div>
-    </div>
   </div>
 </section>
 
